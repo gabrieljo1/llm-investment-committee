@@ -1,0 +1,19 @@
+{
+  "current_simulated_date": "2008-01-01",
+  "starting_capital_gbp": 1000000,
+  "current_value_gbp": 1000000,
+  "peak_value_gbp": 1000000,
+  "current_drawdown_pct": 0.0,
+  "current_allocation": {},
+  "active_strategies": [],
+  "last_reviewed": null,
+  "next_scheduled_review": "2008-03-31",
+  "history": [
+    {
+      "date": "2008-01-01",
+      "value_gbp": 1000000,
+      "allocation": {},
+      "note": "Simulation initialized. Start date confirmed as 2008-01-01 based on real, verified data coverage (IGLT.L gilts from 2008-01-02; MSCI World Total Return + GBPUSD=X equity conversion, both confirmed from 2008). No allocation chosen yet -- first committee meeting sets the blind Day 1 allocation, drawing on seeded foundational literature (literature/seed_literature.json) plus anything found via date-filtered search up to 2008-01-01."
+    }
+  ]
+}

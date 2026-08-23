@@ -1,0 +1,221 @@
+[
+  {
+    "title": "Portfolio Selection",
+    "authors": [
+      "Harry Markowitz"
+    ],
+    "publication_date": "1952-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "Foundational mean-variance portfolio theory \u00e2\u20ac\u201d diversification reduces risk for a given expected return; origin of modern portfolio construction.",
+    "persona": "Portfolio Theory",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk",
+    "authors": [
+      "William Sharpe"
+    ],
+    "publication_date": "1964-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "CAPM \u00e2\u20ac\u201d expected return as a function of systematic (market) risk via beta.",
+    "persona": "Portfolio Theory",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Efficient Capital Markets: A Review of Theory and Empirical Work",
+    "authors": [
+      "Eugene Fama"
+    ],
+    "publication_date": "1970-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "Formalizes the Efficient Market Hypothesis in weak, semi-strong, and strong forms.",
+    "persona": "Macro Research",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "The Arbitrage Theory of Capital Asset Pricing",
+    "authors": [
+      "Stephen Ross"
+    ],
+    "publication_date": "1976-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Economic Theory",
+    "summary": "APT \u00e2\u20ac\u201d multi-factor alternative to CAPM; expected returns driven by several systematic factors, not just market beta.",
+    "persona": "Portfolio Theory",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Prospect Theory: An Analysis of Decision under Risk",
+    "authors": [
+      "Daniel Kahneman",
+      "Amos Tversky"
+    ],
+    "publication_date": "1979-01-01",
+    "date_precision": "year",
+    "venue": "Econometrica",
+    "summary": "Loss aversion and reference-dependent decision-making under risk \u00e2\u20ac\u201d foundational behavioral finance.",
+    "persona": "Behavioral Finance",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?",
+    "authors": [
+      "Robert Shiller"
+    ],
+    "publication_date": "1981-01-01",
+    "date_precision": "year",
+    "venue": "American Economic Review",
+    "summary": "Evidence of excess volatility in equity prices relative to fundamentals \u00e2\u20ac\u201d early challenge to strict market efficiency.",
+    "persona": "Behavioral Finance",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Does the Stock Market Overreact?",
+    "authors": [
+      "Werner De Bondt",
+      "Richard Thaler"
+    ],
+    "publication_date": "1985-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "Long-term reversal effect \u00e2\u20ac\u201d past losers outperform past winners over 3-5 year horizons, attributed to investor overreaction.",
+    "persona": "Behavioral Finance",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Global Portfolio Optimization",
+    "authors": [
+      "Fischer Black",
+      "Robert Litterman"
+    ],
+    "publication_date": "1992-01-01",
+    "date_precision": "year",
+    "venue": "Financial Analysts Journal",
+    "summary": "Black-Litterman model \u00e2\u20ac\u201d combines market equilibrium with investor views to produce more stable, intuitive portfolio weights than raw mean-variance optimization.",
+    "persona": "Risk Management",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "The Cross-Section of Expected Stock Returns",
+    "authors": [
+      "Eugene Fama",
+      "Kenneth French"
+    ],
+    "publication_date": "1992-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "Size and value effects shown to explain cross-sectional stock returns better than CAPM beta alone.",
+    "persona": "Portfolio Theory",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Common Risk Factors in the Returns on Stocks and Bonds",
+    "authors": [
+      "Eugene Fama",
+      "Kenneth French"
+    ],
+    "publication_date": "1993-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Financial Economics",
+    "summary": "The Fama-French three-factor model \u00e2\u20ac\u201d market, size (SMB), and value (HML) factors.",
+    "persona": "Portfolio Theory",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+    "authors": [
+      "Narasimhan Jegadeesh",
+      "Sheridan Titman"
+    ],
+    "publication_date": "1993-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "Documents the momentum effect \u00e2\u20ac\u201d stocks with strong 3-12 month past returns continue to outperform over the following 3-12 months.",
+    "persona": "Portfolio Theory",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "On Persistence in Mutual Fund Performance",
+    "authors": [
+      "Mark Carhart"
+    ],
+    "publication_date": "1997-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "Adds a momentum factor to Fama-French, producing the four-factor model; shows most fund outperformance is explained by factor exposure, not skill.",
+    "persona": "Portfolio Theory",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "The Adaptive Markets Hypothesis",
+    "authors": [
+      "Andrew Lo"
+    ],
+    "publication_date": "2004-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Portfolio Management",
+    "summary": "Reframes market efficiency as evolutionary and regime-dependent rather than static \u00e2\u20ac\u201d markets adapt, strategies that work can stop working as conditions change.",
+    "persona": "Macro Research",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  },
+  {
+    "title": "The Cross-Section of Volatility and Expected Returns",
+    "authors": [
+      "Andrew Ang",
+      "Robert Hodrick",
+      "Yuhang Xing",
+      "Xiaoyan Zhang"
+    ],
+    "publication_date": "2006-01-01",
+    "date_precision": "year",
+    "venue": "Journal of Finance",
+    "summary": "Documents the low-volatility anomaly \u00e2\u20ac\u201d stocks with high idiosyncratic volatility earn abnormally low average returns, contrary to a simple risk-return tradeoff.",
+    "persona": "Risk Management",
+    "source_type": "seed_corpus",
+    "date_reviewed": "2008-01-01",
+    "checkpoint": "seed",
+    "used_in_decision": null
+  }
+]
