@@ -1,5 +1,7 @@
 # Strategies
 
+> **Note:** the operational content in this file is also consolidated into `CLAUDE.md`, which Claude Code auto-loads once per session. `CLAUDE.md` is canonical — if the two ever disagree, follow it and fix this file. Kept here for human browsing.
+
 Each committee-approved strategy lives here as its own Python module, following the interface in `template_strategy.py`.
 
 A strategy is a function that takes the current simulated date and the price/return history available up to that date, and returns a target weight (0.0–1.0) for how much of the *strategy-layer* allocation it wants, plus any internal asset weights it needs.

@@ -1,5 +1,7 @@
 # Scripts
 
+> **Note:** the operational content in this file is also consolidated into `CLAUDE.md`, which Claude Code auto-loads once per session. `CLAUDE.md` is canonical — if the two ever disagree, follow it and fix this file. Kept here for human browsing.
+
 ## fetch_market_data.py
 
 Pulls benchmark history via `yfinance` and writes it into `data/` in the format the engine expects. Run locally (needs real internet access):

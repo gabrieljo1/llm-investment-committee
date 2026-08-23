@@ -1,5 +1,7 @@
 # Data
 
+> **Note:** the operational content in this file is also consolidated into `CLAUDE.md`, which Claude Code auto-loads once per session. `CLAUDE.md` is canonical — if the two ever disagree, follow it and fix this file. Kept here for human browsing.
+
 Drop benchmark return series here as CSVs. One file per benchmark, e.g.:
 
 - `global_equity.csv`

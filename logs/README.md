@@ -1,5 +1,7 @@
 # Logs
 
+> **Note:** the operational content in this file is also consolidated into `CLAUDE.md`, which Claude Code auto-loads once per session. `CLAUDE.md` is canonical — if the two ever disagree, follow it and fix this file. Kept here for human browsing.
+
 One file per year: `2000.md`, `2001.md`, etc. Each quarterly (or triggered) review gets appended as a section. Suggested template for each entry:
 
 ```markdown

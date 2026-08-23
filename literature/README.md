@@ -1,16 +1,34 @@
 # Literature
 
-## Sourcing: Semantic Scholar API, date-filtered
+> **Note:** operational guidance is consolidated into `CLAUDE.md`, which is canonical. Kept here for human browsing.
 
-Academic literature searches for each checkpoint should use the [Semantic Scholar API](https://api.semanticscholar.org/) (free, no key required for basic use), filtering results to `publicationDate` on or before the current simulated date. This is real enforcement of the no-lookahead rule — the query itself can't return a paper published after the cutoff — rather than relying on manually discarding late results from an ordinary web search.
+## Sourcing: Semantic Scholar, date-filtered
 
-Example query shape (paper search endpoint, filtered by year/date):
+Use the wrapper in `semantic_scholar.py` — **not** raw `requests` calls:
+
+```python
+from literature.semantic_scholar import search, to_log_entry
+
+papers = search("factor investing risk premia", as_of_date="2010-03-31", limit=10)
+entry = to_log_entry(papers[0], summary="why it mattered", persona="Portfolio Theory",
+                     as_of_date="2010-03-31", checkpoint="2010-Q1")
 ```
-https://api.semanticscholar.org/graph/v1/paper/search?query=factor+investing&fields=title,abstract,year,publicationDate,authors&publicationDateOrYear=:2003-03-31
-```
-(`:2003-03-31` means "up to and including this date" in Semantic Scholar's range syntax.)
 
-General web search (for macro events, news, regulatory changes rather than academic papers) doesn't have this kind of built-in date filter, so it stays weaker — use it more cautiously, always checking the source's actual publish date before treating it as known-at-the-time, and prefer the API wherever the question is "does research exist on X yet?"
+It wraps the [`semanticscholar`](https://pypi.org/project/semanticscholar/) package with retry/backoff, and enforces the no-lookahead cutoff **twice** — via the API's `publication_date_or_year=":<date>"` cap, and again with a local re-filter on every result. Both exist so that one upstream change cannot silently leak future papers into a checkpoint.
+
+Set `SEMANTIC_SCHOLAR_API_KEY` in a `.env` file at the repo root (git-ignored; see `.env.example`). Without a key the wrapper still works against the shared public pool, but expect throttling and partial scans — the founding 2008-01-01 checkpoint completed only 2 of 10 planned queries for exactly this reason.
+
+Papers carrying only a year, with no full publication date, are **admitted** on the conservative assumption they appeared on 31 December of that year (so a June cutoff excludes them), but **stored** as `YYYY-01-01` with `date_precision: "year"`, matching the seed corpus convention.
+
+General web search (for macro events, news, regulatory changes rather than academic papers) has no such date filter, so it stays weaker — use it more cautiously, always checking the source's actual publish date, and prefer the API wherever the question is "does research exist on X yet?"
+
+## summary.py — corpus size at a glance
+
+```
+python literature/summary.py
+```
+
+Prints entry count, publication date range, checkpoints covered, and breakdowns by source type and persona — nothing else. **Do not read `literature_log.json` in full**: it is the audit trail and grows for the length of the run, so reading it costs more context every checkpoint to answer questions that are a handful of numbers.
 
 ## literature_log.json — source of truth
 
