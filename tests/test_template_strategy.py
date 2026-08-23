@@ -11,7 +11,7 @@ from datetime import date
 
 
 def make_dummy_history(end_date: str, assets=("global_equity", "uk_gilts_all_stocks")):
-    dates = pd.date_range("2000-01-01", end_date, freq="Q")
+    dates = pd.date_range("2000-01-01", end_date, freq="QE")
     data = {a: [0.01] * len(dates) for a in assets}
     return pd.DataFrame(data, index=dates)
 

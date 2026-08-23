@@ -18,10 +18,10 @@ LOG_PATH = HERE / "literature_log.json"
 
 
 def main():
-    with open(SEED_PATH) as f:
+    with open(SEED_PATH, encoding="utf-8") as f:
         seed_entries = json.load(f)
 
-    with open(LOG_PATH) as f:
+    with open(LOG_PATH, encoding="utf-8") as f:
         log = json.load(f)
 
     existing_titles = {e["title"] for e in log}
@@ -38,8 +38,8 @@ def main():
         entry_for_log["used_in_decision"] = None  # decided per-checkpoint, not at seed time
         log.append(entry_for_log)
 
-    with open(LOG_PATH, "w") as f:
-        json.dump(log, f, indent=2)
+    with open(LOG_PATH, "w", encoding="utf-8") as f:
+        json.dump(log, f, indent=2, ensure_ascii=False)
 
     print(f"Added {len(new_entries)} seed entries to literature_log.json")
 

@@ -93,7 +93,7 @@ def rebuild_from_log(log_path: Path = None):
     global _client, _collection
 
     log_path = log_path or (Path(__file__).parent / "literature_log.json")
-    with open(log_path) as f:
+    with open(log_path, encoding="utf-8") as f:
         entries = json.load(f)
 
     if STORE_PATH.exists():
