@@ -1,8 +1,8 @@
 {
-  "current_simulated_date": "2008-01-01",
+  "current_simulated_date": "2008-03-31",
   "starting_capital_gbp": 1000000,
-  "current_value_gbp": 1000000,
-  "peak_value_gbp": 1000000,
+  "current_value_gbp": 1000000.0,
+  "peak_value_gbp": 1000000.0,
   "current_drawdown_pct": 0.0,
   "current_allocation": {
     "global_equity": 0.6,
@@ -24,7 +24,5 @@
   },
   "last_reviewed": "2008-01-01",
   "next_scheduled_review": "2008-03-31",
-  "open_issues": [
-    "data/ quarterly series begin 2008-06-30: the resample+pct_change in scripts/fetch_market_data.py consumes 2008-03-31 as its base price, so Q1 2008 has no realized return row. The 2008-03-31 checkpoint must either treat 2008-01-01 -> 2008-03-31 as an unmeasured stub (hold value flat, state it in the log) or refetch daily prices from 2008-01-02 to recover the partial-quarter return. Decide and record before running Q1."
-  ]
+  "open_issues": []
 }
