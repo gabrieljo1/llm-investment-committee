@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# Derived index — rebuildable from literature_log.json via:
+#   python literature/vector_index.py
+literature/vector_store/
