@@ -14,6 +14,8 @@ import pandas as pd
 from pathlib import Path
 from datetime import date
 
+from engine.history import append_history, compute_drawdown_stats
+
 DATA_DIR = Path(__file__).parent.parent / "data"
 STATE_PATH = Path(__file__).parent.parent / "state" / "portfolio_state.json"
 
@@ -58,20 +60,29 @@ def combine_strategy_weights(strategy_layer_weights: dict, asset_weights_per_str
     return combined
 
 
-def apply_period_return(state: dict, period_return: float, as_of: date) -> dict:
-    """Update value, peak, and drawdown after one period's realized portfolio return."""
-    new_value = state["current_value_gbp"] * (1 + period_return)
-    new_peak = max(state["peak_value_gbp"], new_value)
-    drawdown = (new_value - new_peak) / new_peak if new_peak > 0 else 0.0
+def apply_period_return(state: dict, period_return: float, as_of: date, note: str = "") -> dict:
+    """
+    Update value, peak, and drawdown after one period's realized portfolio return.
 
-    state["current_value_gbp"] = new_value
-    state["peak_value_gbp"] = new_peak
-    state["current_drawdown_pct"] = round(drawdown * 100, 2)
-    state["history"].append({
+    The new checkpoint is appended to the history ledger (`state/history.csv`),
+    and peak/drawdown are then read back from it via quantstats rather than
+    tracked incrementally in the state dict. That makes the ledger the single
+    source of truth for the run's shape, with hot state acting as a cache of
+    its latest values — so the two cannot drift apart.
+    """
+    new_value = state["current_value_gbp"] * (1 + period_return)
+
+    append_history({
         "date": as_of.isoformat(),
         "value_gbp": round(new_value, 2),
         "allocation": state["current_allocation"],
+        "note": note,
     })
+
+    stats = compute_drawdown_stats()
+    state["current_value_gbp"] = new_value
+    state["peak_value_gbp"] = stats["peak_value_gbp"]
+    state["current_drawdown_pct"] = stats["current_drawdown_pct"]
     return state
 
 
@@ -85,5 +96,9 @@ if __name__ == "__main__":
     # that lives in whatever script/session drives each checkpoint.
     state = load_state()
     print(f"Current simulated date: {state['current_simulated_date']}")
-    print(f"Current value: £{state['current_value_gbp']:,.2f}")
-    print(f"Drawdown from peak: {state['current_drawdown_pct']}%")
+    print(f"Allocation: {state['current_allocation']}")
+    print(f"Active strategies: {state['active_strategies']}")
+    print()
+    # Numbers come from the ledger, never the ledger itself.
+    for key, value in compute_drawdown_stats().items():
+        print(f"  {key}: {value}")

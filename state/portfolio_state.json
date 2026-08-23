@@ -11,25 +11,6 @@
   "active_strategies": [
     "strategic_asset_allocation"
   ],
-  "last_reviewed": "2008-01-01",
-  "next_scheduled_review": "2008-03-31",
-  "history": [
-    {
-      "date": "2008-01-01",
-      "value_gbp": 1000000,
-      "allocation": {},
-      "note": "Simulation initialized. Start date confirmed as 2008-01-01 based on real, verified data coverage (IGLT.L gilts from 2008-01-02; MSCI World Total Return + GBPUSD=X equity conversion, both confirmed from 2008). No allocation chosen yet -- first committee meeting sets the blind Day 1 allocation, drawing on seeded foundational literature (literature/seed_literature.json) plus anything found via date-filtered search up to 2008-01-01."
-    },
-    {
-      "date": "2008-01-01",
-      "value_gbp": 1000000,
-      "allocation": {
-        "global_equity": 0.6,
-        "uk_gilts_all_stocks": 0.4
-      },
-      "note": "Founding committee meeting. Blind 60/40 global equity / UK gilts strategic allocation adopted, quarterly rebalanced, via strategies/strategic_asset_allocation.py (10/10 tests pass). No return history existed at this date, so the allocation is parameter-free by design -- grounded in the estimation-error literature (Michaud & Ma 1998; DeMiguel, Garlappi & Uppal 2005) rather than an optimizer. Macro Research dissented, arguing for a defensive tilt on the basis of the genuinely pre-2008 credit dislocation (Northern Rock, Sept 2007; Fed TAF, Dec 2007); dissent recorded, not acted on. No value change -- capital deployed at par on Day 1."
-    }
-  ],
   "strategy_layer_weights": {
     "strategic_asset_allocation": 1.0
   },
@@ -41,6 +22,8 @@
     "drawdown_from_peak_pct": -15.0,
     "other": "volatility spike materially outside recent regime; correlation breakdown between held strategies; new dominant consensus in date-gated literature"
   },
+  "last_reviewed": "2008-01-01",
+  "next_scheduled_review": "2008-03-31",
   "open_issues": [
     "data/ quarterly series begin 2008-06-30: the resample+pct_change in scripts/fetch_market_data.py consumes 2008-03-31 as its base price, so Q1 2008 has no realized return row. The 2008-03-31 checkpoint must either treat 2008-01-01 -> 2008-03-31 as an unmeasured stub (hold value flat, state it in the log) or refetch daily prices from 2008-01-02 to recover the partial-quarter return. Decide and record before running Q1."
   ]
