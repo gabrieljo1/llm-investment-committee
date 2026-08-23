@@ -1,6 +1,10 @@
 __pycache__/
 *.pyc
+.claude/
 
 # Derived index — rebuildable from literature_log.json via:
 #   python literature/vector_index.py
 literature/vector_store/
+
+# Secrets — SEMANTIC_SCHOLAR_API_KEY etc. See .env.example
+.env

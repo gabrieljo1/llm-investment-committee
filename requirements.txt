@@ -4,3 +4,6 @@ pytest
 yfinance
 requests
 chromadb
+semanticscholar
+python-dotenv
+quantstats
