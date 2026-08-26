@@ -117,7 +117,11 @@ For corpus size and currency, run `python literature/summary.py` — counts and 
 
 ### Macro/qualitative context
 
-Ordinary web search, which has no built-in date filter — so treat it more cautiously than the API results and always check a source's actual publish date before treating it as known-at-the-time. Retrospective articles about a period are the main contamination risk; disregard them on sight.
+Ordinary web search, which has no built-in date filter — so treat it more cautiously than the API results and always check a source's actual publish date before treating it as known-at-the-time. Retrospective articles about a period are the main contamination risk.
+
+**Standing rule on retrospective sources.** Retrospective sources — post-event histories, later official reports, retrospective journalism — may be used **only** to confirm the date or bare fact of a pre-cutoff event that has *already been surfaced by period-contemporary material*. They must never be the source that surfaces an event, and their narrative framing must never be carried into a checkpoint. Framing is the payload: phrases like "the deepening crisis", "the first sign of what was coming", or "a critical turning point" encode an ending the committee is not entitled to know, and they transfer that ending even when every date in the sentence is pre-cutoff.
+
+Note the limitation this does **not** solve: even "just confirming the date" is influenced by hindsight, because the operator already knows which pre-cutoff facts turned out to matter and will search for those rather than the hundred equally-public facts that led nowhere. Selection is contamination too. This rule narrows the channel; it does not close it. **If a checkpoint's macro context leans heavily on retrospective sources, say so explicitly in the log entry** rather than letting the citation list imply a cleanliness the sourcing does not have.
 
 ## Per-Checkpoint Process
 
@@ -201,7 +205,11 @@ Every log entry states whether the change would run **automatically** or require
 **Governance note:** Automatic.
 ```
 
-## End-of-Run Report
+### On the "hindsight integrity check" paragraph
+
+The 2008-03-31 entry closes with an explicit argument that its own reasoning cuts *against* what hindsight would suggest, offered as evidence the committee was not contaminated. That was doing real work there: the conclusion (worrying about inflation risk in the gilt sleeve, three weeks after Bear Stearns) is exactly the kind of thing a reader could mistake for lookahead-informed positioning, so defending against that reading was worth the words.
+
+**Use it only in that situation** — where a checkpoint's conclusion could plausibly be *mistaken* for lookahead-informed reasoning and the committee wants to defend against the misreading. It must not become a reflexive paragraph appended to every checkpoint regardless of whether there is anything to defend. A claim that appears in every log whatever the content carries no information: if it is unconditional, it is not evidence, and its presence in a genuinely contested entry stops meaning anything either. On a quiet quarter with an obvious conclusion, omit it.
 
 Full decision log condensed; performance vs. 100% global equity, 60/40, and cash (use `engine.stats.benchmark_summary()` for the comparators); retrospective on how the strategy set and code evolved, biggest dissent points, regimes navigated; restated no-lookahead caveat and simplifying assumptions.
 
