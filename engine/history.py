@@ -21,6 +21,19 @@ whole thing" helper.
     value_gbp   portfolio value at that checkpoint
     allocation  JSON object string, e.g. {"global_equity": 0.6, ...}
     note        free text — what the committee did and why, in one paragraph
+    fees_gbp    transaction cost paid at this checkpoint (see below)
+
+`fees_gbp` distinguishes three states, and the distinction matters for the audit
+trail:
+
+    ""      no fee model was in force at this checkpoint. True of every
+            checkpoint before 2008-09-30, which ran under the original
+            "fees ignored" simplifying assumption and is NOT restated.
+    0.00    the fee model was in force and nothing was traded.
+    >0      the fee model was in force and this much was paid.
+
+Reading "" as zero would silently claim the early checkpoints traded for free.
+They did not — the cost simply was not modelled.
 """
 
 from __future__ import annotations
@@ -34,7 +47,7 @@ import pandas as pd
 from engine.stats import performance_summary
 
 HISTORY_PATH = Path(__file__).parent.parent / "state" / "history.csv"
-COLUMNS = ["date", "value_gbp", "allocation", "note"]
+COLUMNS = ["date", "value_gbp", "allocation", "note", "fees_gbp"]
 
 
 def append_history(entry: dict) -> None:
@@ -58,11 +71,13 @@ def append_history(entry: dict) -> None:
         writer = csv.writer(f)
         if is_new:
             writer.writerow(COLUMNS)
+        fees = entry.get("fees_gbp")
         writer.writerow([
             entry["date"],
             entry["value_gbp"],
             allocation,
             entry.get("note", ""),
+            "" if fees is None else round(float(fees), 2),
         ])
 
 
@@ -81,7 +96,26 @@ def load_history() -> pd.DataFrame:
     df["allocation"] = df["allocation"].apply(
         lambda s: json.loads(s) if isinstance(s, str) and s.strip() else {}
     )
+    # Tolerate a ledger written before the fee column existed: absent means
+    # "no fee model in force", which is NaN rather than 0.0.
+    if "fees_gbp" not in df.columns:
+        df["fees_gbp"] = pd.NA
     return df
+
+
+def total_fees_paid() -> float:
+    """
+    Cumulative modelled transaction cost across the run so far.
+
+    Checkpoints with no fee model in force contribute nothing (they are NaN, not
+    zero), so this is "what the model says trading has cost", never a claim about
+    the un-modelled early checkpoints. Exposed as a scalar so fee drag is
+    auditable without reading the ledger into a session.
+    """
+    df = load_history()
+    if df.empty or "fees_gbp" not in df.columns:
+        return 0.0
+    return float(pd.to_numeric(df["fees_gbp"], errors="coerce").fillna(0.0).sum())
 
 
 def value_series() -> pd.Series:
@@ -101,7 +135,9 @@ def compute_drawdown_stats() -> dict:
     the ledger from disk but returns only numbers, so the session context pays
     for ~10 values rather than the full history.
     """
-    return performance_summary(value_series())
+    stats = performance_summary(value_series())
+    stats["total_fees_gbp"] = round(total_fees_paid(), 2)
+    return stats
 
 
 def recent(n: int = 3) -> list[dict]:

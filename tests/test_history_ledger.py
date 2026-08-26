@@ -29,7 +29,7 @@ def test_append_creates_header_once(ledger):
     hist.append_history({"date": "2008-03-31", "value_gbp": 990_000, "allocation": {}, "note": "b"})
 
     lines = ledger.read_text(encoding="utf-8").strip().splitlines()
-    assert lines[0] == "date,value_gbp,allocation,note"
+    assert lines[0] == "date,value_gbp,allocation,note,fees_gbp"
     assert len(lines) == 3, "header must be written once, not per append"
 
 

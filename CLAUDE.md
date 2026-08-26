@@ -27,9 +27,37 @@ A note on the hardest case, from the 2008-01-01 meeting: when a persona wants to
 
 - Start: **1 January 2008** (confirmed data coverage — see below). End: rolls to present (August 2026).
 - Starting capital: £1,000,000 simulated, GBP.
-- Tax/fees: ignored for now (flag as a simplifying assumption in reports).
+- Tax: ignored (flag as a simplifying assumption in reports).
+- Fees: **"fees ignored" is superseded from 2008-09-30 forward** — see *Transaction Costs* below. Tax remains ignored.
 - **Strategy universe open from Day 1** — not seeded with any real-world v1 decision.
 - **Literature has no lower date bound, only the upper (no-lookahead) bound.** Markowitz (1952) is exactly as valid at the Jan 2008 meeting as a 2007 paper — the committee starts with a seeded working knowledge of foundational theory (`literature/seed_literature.json`) rather than live-searching back to the 1950s. Run `python literature/load_seed_literature.py` once before the first checkpoint (already done).
+
+## Transaction Costs
+
+The original simplifying assumption was that fees are ignored. **That assumption is superseded from the 2008-09-30 checkpoint forward.** Trades now carry a modelled cost, deducted from portfolio value at the point of trade.
+
+**This is a methodological upgrade, not a strategy change, and it is not retroactive.** The 2008-01-01, 2008-03-31 and 2008-06-30 checkpoints ran under the original assumption and are **not restated** — their recorded values stand exactly as logged. A future session comparing early and late checkpoints will see a discontinuity in how costs are treated; that discontinuity is deliberate and is recorded here so it does not read as an inconsistency or a bug.
+
+**The model.** A flat cost per trade leg of `FEE_BPS` basis points of that leg's notional, defined in `engine/portfolio_engine.py`. **Default: 10 bps per leg.** A rebalance that sells one asset to fund another is *two legs* and is charged twice — `rebalance_turnover()` sums `|Δweight|` across all assets, which counts both sides naturally.
+
+The 10 bps default is a conservative blend of what a UK retail GIA investor actually pays on a liquid LSE-listed ETF: roughly **5 bps** for half the bid-ask spread (round-trip spreads on UK-listed ETFs run about 0.02%–0.30%), plus roughly **5 bps** of amortised flat per-deal commission (Hargreaves Lansdown £3.95–£6.95 per deal; Vanguard £7.50 to deal at a live quote — about 5 bps on a ~£15k trade). UK-domiciled ETFs are exempt from the 0.5% Stamp Duty Reserve Tax that applies to ordinary UK share purchases, so no stamp duty is modelled. *Sources retrieved 2026-08-26:* `hl.co.uk/shares/exchange-traded-funds-etfs`; Natixis IM, *Assessing ETF cost: Understanding the bid/ask spread*; `uktaxdrag.co.uk` ETF cost comparison.
+
+**Two limitations, both of which keep this a model rather than a measurement:**
+
+1. **A bps model cannot represent a flat per-deal commission.** The flat fee dominates small trades and vanishes on large ones, so 10 bps *understates* a small rebalance and *overstates* a large one. On the £6,740 trade at 2008-06-30, a £7.50 commission alone would have been ~11 bps before any spread.
+2. **The source figures are contemporary, and the run is historical.** Real UK retail dealing in 2008 was dearer — higher commissions, wider ETF spreads, less platform competition — so applying today's costs to 2008-era trades is optimistic. This biases reported performance favourably; it is not a neutral assumption, and the end-of-run report should say so.
+
+**The audit trail.** `state/history.csv` carries a `fees_gbp` column per checkpoint, so fee drag is auditable independently of its effect on value. It distinguishes three states, and collapsing them would misrepresent the run:
+
+| Value | Meaning |
+|---|---|
+| *(empty)* | No fee model was in force. True of every checkpoint before 2008-09-30. |
+| `0.00` | Model in force, nothing traded. |
+| `>0` | Model in force, this much paid. |
+
+Reading empty as zero would claim the early checkpoints traded for free. They did not — the cost simply was not modelled. Cumulative drag is available as a scalar via `engine.history.total_fees_paid()`, and appears in `compute_drawdown_stats()` as `total_fees_gbp`; neither requires reading the ledger.
+
+**Using it in a checkpoint.** `compute_rebalance_cost()` returns drifted weights, turnover, per-asset GBP trades and the fee in one call; pass its `fees_gbp` into `apply_period_return(..., fees_gbp=...)`, which deducts it from the post-return value and records it. Passing `None` records "no model in force" and deducts nothing — that is the pre-2008-09-30 behaviour and should not be used going forward.
 
 ## Review Cadence & Triggers
 
