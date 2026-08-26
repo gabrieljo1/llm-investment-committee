@@ -623,5 +623,104 @@
     "source_type": "web_macro",
     "date_reviewed": "2008-03-31",
     "checkpoint": "2008-Q1-end"
+  },
+  {
+    "title": "What Moves the Stock and Bond Markets? A Variance Decomposition for Long-Term Asset Returns",
+    "authors": [
+      "J. Campbell",
+      "J. Ammer"
+    ],
+    "publication_date": "1993-03-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Decomposes stock and bond returns into news about future cash flows, real rates and inflation. The mechanism by which the two can move together: a shared inflation/real-rate shock hits both, whereas a growth shock moves them oppositely. Directly explains this quarter's observation that both sleeves fell and gilts fell harder.",
+    "persona": "Portfolio Theory",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-06-30",
+    "checkpoint": "2008-Q2",
+    "used_in_decision": true,
+    "semantic_scholar_id": "d51ad12df6044d3c8b900e96c81c4360d154f0c3"
+  },
+  {
+    "title": "The Fiscal and Monetary Linkage between Stock Returns and Inflation",
+    "authors": [
+      "R. Geske",
+      "Richard Roll"
+    ],
+    "publication_date": "1983-03-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Establishes the negative stock-return/inflation relation and traces it to monetary and real-activity channels rather than to inflation per se. Background for reading an inflation-driven quarter in which neither sleeve was a haven.",
+    "persona": "Macro Research",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-06-30",
+    "checkpoint": "2008-Q2",
+    "used_in_decision": true,
+    "semantic_scholar_id": "af7c2a23347b3e1ce71797f56199743e49281280"
+  },
+  {
+    "title": "Bank of England reduces Bank Rate by 0.25 percentage points to 5.0%",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-04-10",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/april/mpc-april-2008",
+    "summary": "MPC votes 6-3 to cut Bank Rate from 5.25% to 5.0% on 10 April. The three-vote minority is notable: the Committee is visibly split between the credit contraction and the inflation overshoot.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-06-30",
+    "checkpoint": "2008-Q2"
+  },
+  {
+    "title": "Bank of England maintains Bank Rate at 5.0% in May and June 2008",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-06-05",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/news/2008/june/mpc-june-2008.pdf",
+    "summary": "Rate held at 5.0% on 8 May and again on 5 June. The easing path that ran from December 2007 has stopped, consistent with the inflation constraint binding.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-06-30",
+    "checkpoint": "2008-Q2"
+  },
+  {
+    "title": "UK CPI reaches 3.3% in May 2008; Governor writes open letter to the Chancellor",
+    "authors": [
+      "Bank of England",
+      "Office for National Statistics"
+    ],
+    "publication_date": "2008-06-17",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/-/media/boe/files/news/2008/june/letter-from-the-governor-to-the-chancellor-announcement.pdf",
+    "summary": "CPI rises from 3.0% in April to 3.3% in May - the highest since the Bank gained independence in 1997, and far enough above target to require the Governor's open letter, published 17 June. King attributes it to global food and energy supply and demand, and states his expectation that inflation rises above 4% in the second half of the year. Recorded as the Governor's stated expectation at this date, not as a fact about the future.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-06-30",
+    "checkpoint": "2008-Q2"
+  },
+  {
+    "title": "Crude oil sets record above $140 a barrel",
+    "authors": [
+      "CNN Money"
+    ],
+    "publication_date": "2008-06-26",
+    "venue": "CNN Money",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://money.cnn.com/2008/06/26/markets/oil/",
+    "summary": "Oil spikes to an intraday record of $140.39 on 26 June, attributed to supply concerns in Africa and the Middle East. Up from the $100 first touched on 2 January. The cost-push impulse behind the CPI print is still intensifying at the checkpoint date.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-06-30",
+    "checkpoint": "2008-Q2"
   }
 ]
