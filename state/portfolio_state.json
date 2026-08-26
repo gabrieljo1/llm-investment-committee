@@ -20,9 +20,41 @@
   },
   "review_triggers": {
     "drawdown_from_peak_pct": -15.0,
-    "other": "volatility spike materially outside recent regime; correlation breakdown between held strategies; new dominant consensus in date-gated literature"
+    "other": "volatility spike materially outside recent regime; correlation breakdown between held strategies; new dominant consensus in date-gated literature",
+    "stock_bond_correlation": {
+      "status": "defined_not_armed",
+      "rule": "Fire an off-cycle review if the trailing 8-quarter correlation between global_equity and uk_gilts_all_stocks turns positive (> 0), indicating the gilt sleeve has stopped diversifying equity risk.",
+      "arming_condition": "Requires >= 8 quarterly return observations. At 2008-03-31 the portfolio has 0 (first return lands 2008-06-30), so the earliest possible arming date is 2010-03-31. Until status flips to 'armed' this trigger CANNOT fire and offers no protection.",
+      "basis": "Ilmanen (2003); Baur & Lucey (2006); Andersson, Krylova & Vahamaa (2008-02)",
+      "defined_at": "2008-03-31",
+      "governance": "sign-off"
+    }
   },
-  "last_reviewed": "2008-01-01",
-  "next_scheduled_review": "2008-03-31",
-  "open_issues": []
+  "last_reviewed": "2008-03-31",
+  "next_scheduled_review": "2008-06-30",
+  "open_issues": [
+    {
+      "id": "index-linked-gilt-data",
+      "opened": "2008-03-31",
+      "issue": "No UK index-linked gilt total-return series exists in data/. This blocks the only action Macro Research and Risk Management actually wanted this quarter: expressing the Campbell & Viceira (2002) point that a nominal bond is not the long-horizon riskless asset.",
+      "next_step": "Candidate ticker INXG.L (iShares GBP Index-Linked Gilts) - INCEPTION DATE UNVERIFIED. The next checkpoint must confirm its actual first trading date via scripts/fetch_market_data.py before treating it as investable, and must not assume it predates the simulated date."
+    },
+    {
+      "id": "short-duration-gilt-data",
+      "opened": "2008-03-31",
+      "issue": "IGLT.L is all-stocks and carries duration the committee did not choose. The short-duration equivalent IGLS.L does not launch until April 2009.",
+      "next_step": "Re-check availability at the 2009-06-30 checkpoint, not before."
+    },
+    {
+      "id": "arm-correlation-trigger",
+      "opened": "2008-03-31",
+      "issue": "review_triggers.stock_bond_correlation is defined but dormant and provides no protection until armed.",
+      "next_step": "At each checkpoint from 2010-03-31, check whether 8 quarterly observations exist; if so, implement the computation, arm the trigger, and record the arming."
+    }
+  ],
+  "allocation_rationale": {
+    "global_equity": "Growth engine. Unhedged GBP exposure to MSCI World total return.",
+    "uk_gilts_all_stocks": "CONDITIONAL diversifier, not an unconditional buffer. Ilmanen (2003), Baur & Lucey (2006) and Andersson, Krylova & Vahamaa (2008-02) establish that stock-bond correlation is regime-dependent: negative under flight-to-quality, positive under inflation shocks. Also carries material unhedged duration inherited from instrument availability (IGLT.L is all-stocks) rather than chosen; Campbell & Viceira (2002) note the nominal bond is not the long-horizon riskless asset. Still serves as the rebalancing reservoir.",
+    "recorded_at": "2008-03-31"
+  }
 }

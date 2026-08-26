@@ -369,5 +369,259 @@
     "checkpoint": "2008-Q1",
     "used_in_decision": true,
     "url": "https://www.federalreserve.gov/monetarypolicy/20071212a.htm"
+  },
+  {
+    "title": "Why does the correlation between stock and bond returns vary over time?",
+    "authors": [
+      "M. Andersson",
+      "E. Krylova",
+      "Sami Vähämaa"
+    ],
+    "publication_date": "2008-02-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Decisive paper this quarter, and genuinely new since the founding cutoff. Stock-bond correlation is not a constant but varies with inflation expectations and equity-market uncertainty: high inflation expectations push it positive, equity stress pushes it negative via flight-to-quality. Directly conditions the 60/40's core diversification premise, because both forces are currently live at once.",
+    "persona": "Risk Management",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "c13815c6069a9be976e1d2bb41aa31445eaf0ca7"
+  },
+  {
+    "title": "Stock-Bond Correlations",
+    "authors": [
+      "A. Ilmanen"
+    ],
+    "publication_date": "2003-09-30",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Stock-bond correlation was persistently positive through the high-inflation 1970s-80s and turned negative in the late 1990s. Establishes that the diversification the gilt sleeve is supposed to provide is a regime property, not a permanent feature of the pair.",
+    "persona": "Risk Management",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "4fedb6935380af2c4ef9274ccb267644911c25e5"
+  },
+  {
+    "title": "Flight-to-quality or Contagion? An Empirical Analysis of Stock-bond correlations",
+    "authors": [
+      "D. Baur",
+      "B. Lucey"
+    ],
+    "publication_date": "2006-04-05",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Separates flight-to-quality (equity down, bonds up, correlation negative) from contagion (both down together). Confirms flight-to-quality is real and identifiable, which is the mechanism the 40% gilt sleeve relies on in an equity drawdown.",
+    "persona": "Risk Management",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "5cafa02f47c287f25e3b4999510d3d47dfc077ab"
+  },
+  {
+    "title": "Strategic Asset Allocation: Portfolio Choice for Long-Term Investors",
+    "authors": [
+      "J. Campbell",
+      "Luis M. Viceira"
+    ],
+    "publication_date": "2002-01-03",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "For a long-horizon investor the riskless asset is an inflation-indexed bond, not cash and not a nominal bond; nominal long bonds carry inflation risk that compounds over the horizon. Sharpens what the all-stocks nominal gilt sleeve actually is - a duration and inflation exposure, not a risk-free anchor.",
+    "persona": "Portfolio Theory",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "386c1291ff2d5809fbc15cb16bc50199e777f380"
+  },
+  {
+    "title": "Improved estimation of the covariance matrix of stock returns with an application to portfolio selection",
+    "authors": [
+      "Olivier Ledoit",
+      "Michael Wolf"
+    ],
+    "publication_date": "2003-12-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Shrinkage toward a structured target materially reduces covariance estimation error. Noted and deliberately not adopted: shrinkage still requires a return sample, and at this checkpoint the portfolio has zero realized return observations.",
+    "persona": "Portfolio Theory",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "b53bcfa7ce96fad265131c3d336075d1f8a573f6"
+  },
+  {
+    "title": "Asset Market Linkages in Crisis Periods",
+    "authors": [
+      "Philipp Hartmann",
+      "Philipp Hartmann",
+      "Stefan Straetmans",
+      "Stefan Straetmans",
+      "Casper G. de Vries",
+      "Casper G. de Vries",
+      "Casper G. de Vries"
+    ],
+    "publication_date": "2004-01-01",
+    "date_precision": "year",
+    "venue": "Review of Economics and Statistics",
+    "summary": "Cross-asset linkages change in crisis periods; diversification measured in calm conditions overstates what is available under stress. Supports treating the gilt sleeve's buffer property as conditional rather than assumed.",
+    "persona": "Risk Management",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "8ec35fbb89fe90e8a7321236e45c167b85373a83"
+  },
+  {
+    "title": "Stock Return Predictability: Is it There?",
+    "authors": [
+      "G. Bekaert",
+      "Andrew Ang"
+    ],
+    "publication_date": "2001-03-04",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Evidence for return predictability from dividend yield and similar ratios is far weaker than early studies suggested once statistical issues are handled properly. Closes out a pre-registered query topic and supports continuing to defer any tactical macro overlay.",
+    "persona": "Macro Research",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "2d2d3a8a9c467877fbbde09dd0817a201db91469"
+  },
+  {
+    "title": "Efficient Tests of Stock Return Predictability",
+    "authors": [
+      "J. Campbell",
+      "Motohiro Yogo"
+    ],
+    "publication_date": "2006-07-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Corrects the inference problems in predictive regressions; surviving predictability is modest. Reinforces that no defensible tactical timing model is available to this committee.",
+    "persona": "Macro Research",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": true,
+    "semantic_scholar_id": "4230baa62bf70361e96430e48a22986f131e3f64"
+  },
+  {
+    "title": "Home Sweet Home: Home Bias and International Diversification Among Individual Investors",
+    "authors": [
+      "A. Karlsson",
+      "Lars L. Nordén"
+    ],
+    "publication_date": "2007-04-20",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Home bias is pervasive among individual investors and behaviorally rather than rationally driven. Noted as a check on the current structure: the portfolio holds global equity but domestic UK gilts, a deliberate currency-matching choice for a GBP investor rather than an unexamined home bias. No action.",
+    "persona": "Behavioral Finance",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end",
+    "used_in_decision": false,
+    "semantic_scholar_id": "72d8b340b9c8675e15ab5d5832e84e31c8d16fdf"
+  },
+  {
+    "title": "Oil price reaches $100 a barrel for the first time",
+    "authors": [
+      "NPR"
+    ],
+    "publication_date": "2008-01-02",
+    "venue": "NPR",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.npr.org/2008/01/02/17784031/oil-prices-jump-to-100-a-barrel",
+    "summary": "Crude briefly touches $100/barrel for the first time on the second trading day of the year. A visible cost-push impulse feeding the inflation leg of the stock-bond correlation argument.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end"
+  },
+  {
+    "title": "Bank of England reduces Bank Rate by 0.25 percentage points to 5.25%",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-02-07",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/minutes/2008/monetary-policy-committee-february-2008",
+    "summary": "MPC votes 8-1 to cut Bank Rate from 5.50% to 5.25% at the 6-7 February meeting. Second cut in three months, taken while CPI was already above target - evidence the Committee was weighting downside growth risk against a live inflation overshoot.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end"
+  },
+  {
+    "title": "Northern Rock taken into temporary public ownership",
+    "authors": [
+      "HM Treasury"
+    ],
+    "publication_date": "2008-02-17",
+    "venue": "HM Treasury",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://en.wikipedia.org/wiki/Nationalisation_of_Northern_Rock",
+    "summary": "The Chancellor announces Northern Rock will be taken into temporary public ownership; the Banking (Special Provisions) Act receives Royal Assent and shares transfer on 22 February. The September 2007 liquidity support did not resolve it.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end"
+  },
+  {
+    "title": "Bank of England maintains Bank Rate at 5.25%",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-03-06",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/march/mpc-march-2008",
+    "summary": "MPC holds at 5.25% at the 5-6 March meeting, minutes published 19 March. A pause rather than a continued easing path, consistent with the Committee being constrained by the inflation overshoot.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end"
+  },
+  {
+    "title": "JPMorgan Chase agrees to acquire Bear Stearns with Federal Reserve support",
+    "authors": [
+      "Federal Reserve"
+    ],
+    "publication_date": "2008-03-16",
+    "venue": "Federal Reserve",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.federalreserve.gov/newsevents/reform_bearstearns.htm",
+    "summary": "The Federal Reserve Board authorises FRBNY to extend credit to Bear Stearns through JPMorgan Chase on 14 March; Bear Stearns accepts a merger offer from JPMorgan on Sunday 16 March. A major US broker-dealer fails as a going concern three weeks before this checkpoint.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end"
+  },
+  {
+    "title": "UK CPI inflation rises to 2.5% in the year to February 2008",
+    "authors": [
+      "Office for National Statistics"
+    ],
+    "publication_date": "2008-03-18",
+    "venue": "ONS",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://tradingeconomics.com/articles/03182008065409.htm",
+    "summary": "CPI rises to 2.5% from 2.2% in January, a nine-month high and above the Bank's 2% target, partly reflecting an ONS methodology change recording gas and electricity tariff rises in full at introduction. The inflation leg of the correlation-regime argument is not hypothetical at this date.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-03-31",
+    "checkpoint": "2008-Q1-end"
   }
 ]
