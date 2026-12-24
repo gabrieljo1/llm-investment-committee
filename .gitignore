@@ -8,3 +8,6 @@ literature/vector_store/
 
 # Secrets — SEMANTIC_SCHOLAR_API_KEY etc. See .env.example
 .env
+
+# Local environment
+.venv/
