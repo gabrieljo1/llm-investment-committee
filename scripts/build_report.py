@@ -64,7 +64,7 @@ def draw(curves: dict[str, pd.Series], path: Path) -> None:
     first = next(iter(curves.values()))
     period = f"{first.index[0]:%B %Y} to {first.index[-1]:%B %Y}"
     ax.set_title(f"£1m of simulated capital, {period}", loc="left", fontsize=12)
-    ax.set_xticks(first.index[:: max(1, len(first) // 8)])
+    ax.set_xticks(first.index[:: -(-len(first) // 6)])
     ax.xaxis.set_major_formatter(matplotlib.dates.DateFormatter("%b %Y"))
     ax.yaxis.set_major_formatter("£{x:,.0f}k")
     ax.grid(axis="y", color="#e2e2e0", linewidth=0.8)

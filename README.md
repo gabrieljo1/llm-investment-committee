@@ -12,28 +12,31 @@ quarter by quarter from January 2008, using only research and data dated before 
 
 ## Results so far
 
-The simulation has reached **31 March 2010**: ten meetings and eight measured quarters.
+The simulation has reached **31 December 2010**: thirteen meetings and eleven measured quarters.
 
 | | Value of £1m | Return | Worst fall |
 | --- | ---: | ---: | ---: |
-| Committee, after costs | £1,071,866 | +7.2% | −12.0% |
-| 60/40 benchmark, no costs | £1,072,232 | +7.2% | −12.0% |
-| 100% global equity, no costs | £1,091,423 | +9.1% | −22.5% |
+| Committee, after costs | £1,118,888 | +11.9% | −12.0% |
+| 60/40 benchmark, no costs | £1,119,443 | +11.9% | −12.0% |
+| 100% global equity, no costs | £1,144,688 | +14.5% | −22.5% |
 
 **The committee has not beaten anything.** It has held a 60/40 split of global equity and UK gilts
-since its first meeting, so it matches the benchmark apart from about £330 of trading costs. Eight
+since its first meeting, so it matches the benchmark apart from about £560 of trading costs. Eleven
 quarters would say very little about performance in any case.
 
-The reasoning is the interesting part. In two years the committee:
+The reasoning is the interesting part. In three years the committee:
 
 - turned down index-linked gilts, because its mandate states no liability for them to hedge;
 - reviewed a 13.4% quarterly *gain* as a volatility alarm, because its rule did not say "losses only";
 - found that its own equity data left out dividends, and wrote that down rather than restating it;
 - fixed a test nine months ahead for switching to short-dated gilts, got a barely positive answer
-  (a correlation of +0.009), and voted 3 to 1 to follow the rule anyway.
+  (a correlation of +0.009), and voted 3 to 1 to follow the rule anyway;
+- was overruled at sign-off, because eight quarters cannot show whether a correlation is positive or
+  negative. The rule now uses two years of weekly data and needs a clear answer.
 
-That last vote would be its first change of strategy. It is waiting for human sign-off, and the
-simulation is paused until then.
+The switch would have been its first change of strategy. The project owner delegated that sign-off to
+the AI model that runs the simulation, so no person reviewed it. The model also knows how gilts did
+afterwards, and [the decision](logs/2010.md) says so.
 
 Reproduce the table and chart with `python scripts/build_report.py`. The full reasoning, including
 dissent, is in [`logs/`](logs/).
@@ -114,7 +117,7 @@ To run the next meeting:
 
 ## Roadmap
 
-- Decide the short-dated gilt vote, then run the meetings to the end of 2010.
+- Run more quarters, one meeting at a time.
 - Decide whether to move to an equity series that includes dividends.
 
 ## Licence
