@@ -119,11 +119,17 @@ def total_fees_paid() -> float:
 
 
 def value_series() -> pd.Series:
-    """Portfolio value indexed by checkpoint date."""
+    """
+    Portfolio value indexed by checkpoint date, one value per date.
+
+    A date can have two ledger rows (a methodology stub and its review). The
+    last one stands, so a second row never counts as an extra 0% quarter.
+    """
     df = load_history()
     if df.empty:
         return pd.Series(dtype=float)
-    return df.set_index("date")["value_gbp"].astype(float)
+    values = df.set_index("date")["value_gbp"].astype(float)
+    return values[~values.index.duplicated(keep="last")]
 
 
 def compute_drawdown_stats() -> dict:

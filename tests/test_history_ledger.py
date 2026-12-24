@@ -142,3 +142,12 @@ def test_performance_summary_on_empty_series():
     assert summary["n_observations"] == 0
     assert summary["current_value_gbp"] is None
     assert summary["max_drawdown_pct"] == 0.0
+
+
+def test_two_rows_on_one_date_are_one_observation(ledger):
+    """A stub and its review share a date. Counting both would add a fake 0% quarter."""
+    for day, value in [("2008-01-01", 100), ("2008-01-01", 100), ("2008-03-31", 100),
+                       ("2008-03-31", 100), ("2008-06-30", 96)]:
+        hist.append_history({"date": day, "value_gbp": value, "allocation": {}, "note": ""})
+    assert hist.value_series().tolist() == [100, 100, 96]
+    assert hist.compute_drawdown_stats()["n_return_periods"] == 2
