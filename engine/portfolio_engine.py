@@ -15,9 +15,10 @@ restated. See the Transaction Costs section of CLAUDE.md.
 """
 
 import json
-import pandas as pd
-from pathlib import Path
 from datetime import date
+from pathlib import Path
+
+import pandas as pd
 
 from engine.history import append_history, compute_drawdown_stats
 

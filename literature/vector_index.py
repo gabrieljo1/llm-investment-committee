@@ -28,9 +28,9 @@ Usage:
     results = query("momentum and trend-following strategies", as_of_date="2018-06-30")
 """
 
-import chromadb
 from pathlib import Path
-from datetime import date
+
+import chromadb
 
 STORE_PATH = Path(__file__).parent / "vector_store"
 
@@ -77,7 +77,7 @@ def query(text: str, as_of_date: str, n_results: int = 5) -> list[dict]:
     raw = collection.query(query_texts=[text], n_results=n_results * 3)  # overfetch, then filter
 
     results = []
-    for doc, meta, dist in zip(raw["documents"][0], raw["metadatas"][0], raw["distances"][0]):
+    for doc, meta, dist in zip(raw["documents"][0], raw["metadatas"][0], raw["distances"][0], strict=True):
         if meta["publication_date"] <= as_of_date:
             results.append({**meta, "matched_text": doc, "distance": dist})
         if len(results) >= n_results:

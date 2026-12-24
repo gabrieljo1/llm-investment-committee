@@ -12,8 +12,8 @@ approved, since it's the one bug that can silently invalidate the whole run.
 """
 
 from datetime import date
-import pandas as pd
 
+import pandas as pd
 
 STRATEGY_NAME = "template_strategy"          # rename per strategy
 INTRODUCED_DATE = "2008-01-01"                # date the committee approved this

@@ -20,15 +20,16 @@ one and drop the FX step — flag which you want, since it changes the
 committee's actual realized returns.
 """
 
+from pathlib import Path
+
 import pandas as pd
 import yfinance as yf
-from pathlib import Path
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 START = "2008-01-01"  # confirmed clean coverage for both series from here — see CLAUDE.md
 END = None  # defaults to today
 
-GLOBAL_EQUITY_TICKER = "^990100-USD-STRD"   # MSCI World Total Return, USD
+GLOBAL_EQUITY_TICKER = "^990100-USD-STRD"   # MSCI World PRICE index, USD: leaves out dividends
 UK_GILTS_TICKER = "IGLT.L"                   # iShares Core UK Gilts (all-stocks) — confirmed data from 2008-01-02
 FX_TICKER = "GBPUSD=X"                       # for converting the USD equity series to GBP
 
@@ -63,7 +64,7 @@ def save(series: pd.Series, filename: str):
 
 
 if __name__ == "__main__":
-    print("Fetching global equity (MSCI World Total Return, GBP-converted)...")
+    print("Fetching global equity (MSCI World price index, GBP-converted)...")
     global_equity = fetch_and_convert_global_equity()
     save(global_equity, "global_equity.csv")
 

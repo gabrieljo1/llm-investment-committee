@@ -114,7 +114,8 @@ def test_stats_returns_only_scalars(ledger):
     for the file. Guard against anyone returning a Series or DataFrame here.
     """
     for i in range(8):
-        hist.append_history({"date": f"2009-0{i + 1}-01", "value_gbp": 1000 * (1 + i * 0.1), "allocation": {}, "note": ""})
+        value = 1000 * (1 + i * 0.1)
+        hist.append_history({"date": f"2009-0{i + 1}-01", "value_gbp": value, "allocation": {}, "note": ""})
     for key, value in hist.compute_drawdown_stats().items():
         assert isinstance(value, (int, float, type(None))), f"{key} is {type(value).__name__}, not a scalar"
 

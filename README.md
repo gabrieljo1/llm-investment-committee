@@ -1,20 +1,112 @@
-# Autonomous Investment Committee — Historical Backtest (2008–2026)
+# LLM investment committee
 
-See `CLAUDE.md` for the full simulation protocol — that's what Claude Code reads at the start of every session.
+A language model plays a four-person investment committee. It manages £1 million of simulated money
+quarter by quarter from January 2008, using only research and data dated before each meeting.
 
-## Quickstart
+> **Read this first: the results cannot show skill.** The model was trained on text written long
+> after 2008, so it already knows what happened. The rules below limit that knowledge and record
+> where it might have leaked in, but they **cannot remove it**. This project shows how such a process
+> behaves. It is not evidence of out-of-sample performance, and it is not financial advice.
 
-1. `pip install -r requirements.txt`
-2. Copy `.env.example` to `.env` and add a [Semantic Scholar API key](https://www.semanticscholar.org/product/api). Optional but recommended — without one, literature scans are heavily rate-limited and come back partial.
-3. Run `python scripts/fetch_market_data.py` to pull benchmark data into `data/` automatically (see `scripts/README.md` for the manual fallback if you'd rather not, or if a ticker's history turns out too short). Check the printed date ranges match what you expect.
-4. Run `python literature/load_seed_literature.py` to load the foundational finance literature (Markowitz, Fama-French, etc.) into the log and vector index, so the committee isn't starting from zero.
-5. `git init && git add -A && git commit -m "Initial project scaffold"`
-6. Open in VS Code with the Claude Code extension, and start a session with something like:
-   > "Run the first committee meeting — Q1 2008, blind allocation drawing on seeded foundational literature plus anything found via search up to 2008-01-01."
-7. Each subsequent session: "Run Q2 2008" / "Run 2009" / etc. Claude Code will read `CLAUDE.md` + `state/portfolio_state.json` + recent `logs/` entries and pick up from there.
+![Committee portfolio against a 60/40 benchmark and global equity](docs/equity_curve.png)
 
-## What each session should end with
+## Results so far
 
-- `state/portfolio_state.json` (hot state) and `state/history.csv` (ledger) updated
-- The relevant `logs/YYYY.md` file updated with that checkpoint's entry
-- If a new strategy was introduced: a module in `strategies/`, a passing test in `tests/`, and a git commit referencing the checkpoint date
+The simulation has reached **30 September 2008**: four meetings and two measured quarters.
+
+| | Value of £1m | Return | Worst fall |
+| --- | ---: | ---: | ---: |
+| Committee, after costs | £944,759 | −5.52% | −5.52% |
+| 60/40 benchmark, no costs | £944,806 | −5.52% | −5.52% |
+| 100% global equity, no costs | £915,893 | −8.41% | −8.41% |
+
+The committee has held a 60/40 split of global equity and UK gilts since its first meeting, so it
+matches the benchmark apart from £47 of trading costs. With no return history to estimate from, it
+chose a fixed split over an optimiser, and nothing since has met its own bar for a change. Two
+quarters say nothing about performance either way.
+
+Reproduce the table and chart with `python scripts/build_report.py`. The full reasoning, including
+dissent, is in [`logs/2008.md`](logs/2008.md).
+
+## The problem
+
+Backtests of LLM "investors" usually ignore the fact that the model has read the ending. This project
+treats that as the main design problem. It asks what an honest process would look like: what the
+committee could have known, what it wanted to do, and why it did or did not act.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Set the simulated date] --> B[Portfolio snapshot<br/>from the ledger]
+    B --> C[Literature scan<br/>date-capped search]
+    C --> D{Trigger fired or<br/>real disagreement?}
+    D -- yes --> E[Four-person debate]
+    D -- no --> F[Short entry]
+    E --> G[Decision]
+    F --> G
+    G --> H[New strategy?<br/>Write it and test it first]
+    H --> I[Log, ledger and state<br/>committed to git]
+    I --> A
+```
+
+**The committee** is Portfolio Theory, Risk Management, Macro Research and Behavioural Finance.
+
+**The no-lookahead rules:**
+
+- Paper searches are capped at the simulated date twice: in the API request and again in the code.
+- Market data is cut at the simulated date before anything reads it.
+- Every source is logged with its publication date. Later material that turns up in a search is left
+  out, and the log says so.
+- If a member wants to act on news that points the same way as hindsight, the argument is recorded
+  and **not acted on**. The portfolio reacts through rules agreed in advance, such as a review after a
+  15% fall.
+
+**What can still leak.** The model chooses which true facts from 2008 to look up, and it knows which
+ones turned out to matter. The rules narrow that channel but do not close it.
+
+The complete protocol is in [`CLAUDE.md`](CLAUDE.md).
+
+## Tech stack
+
+Python, pandas, quantstats, ChromaDB for searching papers already read, the Semantic Scholar API,
+yfinance, pytest, ruff and GitHub Actions. The committee itself runs in Claude Code.
+
+## Setup
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate            # macOS or Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python -m pytest tests            # no key or network needed
+python scripts/build_report.py
+```
+
+To run the next meeting:
+
+1. Copy `.env.example` to `.env`. A free Semantic Scholar key is optional, but searches are slow
+   without one.
+2. Run `python literature/vector_index.py` to rebuild the paper index.
+3. Open the folder in Claude Code and ask for the next quarter, for example "Run Q4 2008". It reads
+   the protocol and the saved state, and commits the result.
+
+## Limitations
+
+- **Hindsight**, as above. It affects every decision in the log.
+- **The equity series leaves out dividends.** It was labelled as total return until the third
+  quarterly review found the mistake. Equity is understated by about 2 percentage points a year in the
+  portfolio and in both benchmarks.
+- The first quarter of 2008 was not measured, so the record starts on 31 March 2008.
+- Trading costs (0.10% per trade) apply from 30 September 2008. Earlier meetings were not restated.
+- Tax is ignored, and equity is not hedged against currency moves.
+- The gilt fund holds long-dated bonds, because no short-dated fund existed yet.
+- One model plays all four members, so their disagreements are not independent opinions.
+
+## Roadmap
+
+- Run the meetings to the end of 2010.
+- Decide whether to move to an equity series that includes dividends.
+
+## Licence
+
+[MIT](LICENSE)

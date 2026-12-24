@@ -112,7 +112,7 @@ date,total_return
 
 Current coverage, confirmed clean and single-source from 2008-01-02:
 
-- `global_equity.csv` — MSCI World Total Return (`^990100-USD-STRD`), USD, converted to GBP via `GBPUSD=X`. Unhedged.
+- `global_equity.csv` — MSCI World **price** index (`^990100-USD-STRD`), USD, converted to GBP via `GBPUSD=X`. Unhedged. **It leaves out dividends**, so equity returns are understated by about 2 percentage points a year. This was labelled "Total Return" until the 2008-09-30 checkpoint found the error; see `open_issues`.
 - `uk_gilts_all_stocks.csv` — `IGLT.L` (iShares Core UK Gilts). Note this is **all-stocks**, carrying material duration risk. The short-duration equivalent `IGLS.L` does not launch until **April 2009**, so it is not a Day 1 option; the committee may weight toward shorter duration once that data exists, or reason about duration qualitatively before then.
 
 The simulation starts in January 2008 rather than 2000 because earlier history exists for equity but not for a clean, ungapped gilts series; splicing sources was deliberately rejected over methodology-seam risk.

@@ -2,10 +2,10 @@
 Template test file. Copy per strategy alongside the strategy module.
 """
 
-import pandas as pd
-import pytest
 from datetime import date
 
+import pandas as pd
+import pytest
 
 # from strategies.your_strategy_name import generate_weights
 
