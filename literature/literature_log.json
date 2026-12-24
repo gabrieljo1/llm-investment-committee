@@ -1347,5 +1347,85 @@
     "source_type": "web_macro",
     "date_reviewed": "2010-06-30",
     "checkpoint": "2010-Q2"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and the Size of the Asset Purchase Programme at £200 billion (July 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-07-08",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/july/mpc-july-2010",
+    "summary": "No change to Bank Rate or to the stock of purchases.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-09-30",
+    "checkpoint": "2010-Q3"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and the Size of the Asset Purchase Programme at £200 billion (August 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-08-05",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/august/mpc-august-2010",
+    "summary": "No change to Bank Rate or to the stock of purchases.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-09-30",
+    "checkpoint": "2010-Q3"
+  },
+  {
+    "title": "Letter from the Governor to the Chancellor (August 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-08-17",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/august/letter-from-the-governor-to-the-chancellor",
+    "summary": "CPI inflation in the 12 months to July was 3.1%, which required an open letter.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-09-30",
+    "checkpoint": "2010-Q3"
+  },
+  {
+    "title": "The financial market impact of quantitative easing (Working Paper 393, Joyce, Lasaosa, Stevens and Tong)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-08-25",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/working-paper/2010/the-financial-market-impact-of-quantitative-easing",
+    "summary": "Estimates that asset purchases may have lowered gilt yields by about 100 basis points, mostly through a portfolio rebalancing channel. Read from the abstract. Background only.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-09-30",
+    "checkpoint": "2010-Q3"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and the Size of the Asset Purchase Programme at £200 Billion (September 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-09-09",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/september/mpc-september-2010",
+    "summary": "No change to Bank Rate or to the stock of purchases.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-09-30",
+    "checkpoint": "2010-Q3"
   }
 ]
