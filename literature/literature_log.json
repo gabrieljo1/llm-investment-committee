@@ -1000,5 +1000,72 @@
     "source_type": "web_macro",
     "date_reviewed": "2008-12-31",
     "checkpoint": "2008-Q4"
+  },
+  {
+    "title": "Strategic asset allocation with liabilities: beyond stocks and bonds",
+    "authors": [
+      "R. Hoevenaars",
+      "R. Molenaar",
+      "P. Schotman",
+      "T. Steenkamp"
+    ],
+    "publication_date": "2008-09-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Extends long-horizon allocation to investors with real liabilities and more asset classes. Index-linked and other real assets earn their place through the liability they hedge, which supports the December reason for rejecting them under a mandate with none. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Portfolio Theory",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2009-03-31",
+    "checkpoint": "2009-Q1",
+    "used_in_decision": true,
+    "semantic_scholar_id": "a29e24389807404abf09d2314de38c27e9523a49"
+  },
+  {
+    "title": "Bank of England Reduces Bank Rate by 0.5 Percentage Points to 0.5% and Announces £75 Billion Asset Purchase Programme",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-03-05",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/march/mpc-march-2009",
+    "summary": "Bank Rate falls to 0.5% and the Bank starts buying assets with new central bank reserves. CPI inflation 3.0% in January.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-03-31",
+    "checkpoint": "2009-Q1"
+  },
+  {
+    "title": "Asset Purchase Facility - Corporate Bond Secondary Market Purchase Scheme",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-03-19",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/march/asset-purchase-facility-corporate-bond-secondary-market-purchase-scheme",
+    "summary": "States that most of the purchases by value are likely to be gilts, the asset in the portfolio's 40% sleeve.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-03-31",
+    "checkpoint": "2009-Q1"
+  },
+  {
+    "title": "Letter from the Governor to the Chancellor (March 2009)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-03-24",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/march/letter-from-the-governor-to-the-chancellor",
+    "summary": "CPI inflation in the 12 months to February was 3.2%, which required an open letter.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-03-31",
+    "checkpoint": "2009-Q1"
   }
 ]
