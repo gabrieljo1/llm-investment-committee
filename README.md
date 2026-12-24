@@ -21,7 +21,7 @@ The simulation has reached **31 December 2010**: thirteen meetings and eleven me
 | 100% global equity, no costs | £1,144,688 | +14.5% | −22.5% |
 
 **The committee has not beaten anything.** It has held a 60/40 split of global equity and UK gilts
-since its first meeting, so it matches the benchmark apart from about £560 of trading costs. Eleven
+since its first meeting, so it matches the benchmark apart from £493 of trading costs and the growth that money missed (£555 in all). Eleven
 quarters would say very little about performance in any case.
 
 The reasoning is the interesting part. In three years the committee:
@@ -120,6 +120,8 @@ To run the next meeting:
 - Run more quarters, one meeting at a time.
 - Decide whether to move to an equity series that includes dividends.
 
-## Licence
+## Credits and licence
 
-[MIT](LICENSE)
+Built by Gabriel Singleton with help from AI coding tools. Prices come from Yahoo Finance: the MSCI World price index,
+the pound-dollar rate, and the iShares gilt funds IGLT and IGLS. Only calculated returns are stored here, not prices.
+Paper details come from [Semantic Scholar](https://www.semanticscholar.org/). The code is under the [MIT licence](LICENSE).
