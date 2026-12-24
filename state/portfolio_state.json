@@ -1,9 +1,9 @@
 {
-  "current_simulated_date": "2010-03-31",
+  "current_simulated_date": "2010-06-30",
   "starting_capital_gbp": 1000000,
-  "current_value_gbp": 1071865.8929465767,
+  "current_value_gbp": 1005400.1209266827,
   "peak_value_gbp": 1071865.89,
-  "current_drawdown_pct": 0.0,
+  "current_drawdown_pct": -6.2,
   "current_allocation": {
     "global_equity": 0.6,
     "uk_gilts_all_stocks": 0.4
@@ -22,7 +22,7 @@
     "drawdown_from_peak_pct": -15.0,
     "other": "correlation breakdown between held strategies; new dominant consensus in date-gated literature",
     "stock_bond_correlation": {
-      "status": "armed; did not fire on the 2010-03-31 reading",
+      "status": "armed; did not fire on the 2010-06-30 reading",
       "rule": "Fire an off-cycle review if the two-year weekly correlation between global_equity and uk_gilts_all_stocks is clearly positive: the low end of its 95% interval is above zero.",
       "arming_condition": "Armed. Computed by engine.triggers.correlation_range on data/weekly/stock_bond.csv, refreshed with scripts/fetch_weekly.py at every review.",
       "basis": "Ilmanen (2003); Baur & Lucey (2006); Andersson, Krylova & Vahamaa (2008-02)",
@@ -31,12 +31,12 @@
       "observations_recorded": 8,
       "observations_required": 8,
       "observation_note": "Observation 1 (2008-06-30): global_equity -2.89%, uk_gilts_all_stocks -5.69% - both negative, gilts the larger loser. Directionally consistent with the positive-co-movement concern this trigger exists to detect, but ONE observation carries no statistical content and must not be acted on. Observation 2 (2008-09-30): global_equity -5.69%, uk_gilts_all_stocks +4.60% - opposite signs, the reverse of observation 1. Two points always correlate at exactly +1 or -1, so no correlation is reported. Observation 3 (2008-12-31): global_equity -5.37%, uk_gilts_all_stocks +7.69%. Observation 4 (2009-03-31): global_equity -10.60%, uk_gilts_all_stocks -0.81%. Observation 5 (2009-06-30): global_equity +4.29%, uk_gilts_all_stocks -3.37%. Observation 6 (2009-09-30): global_equity +20.30%, uk_gilts_all_stocks +3.15%. Observation 7 (2009-12-31): global_equity +2.53%, uk_gilts_all_stocks -3.90%. Observation 8 (2010-03-31): global_equity +9.49%, uk_gilts_all_stocks +1.03%.",
-      "latest_value": -0.177,
-      "latest_value_date": "2010-03-31",
+      "latest_value": -0.185,
+      "latest_value_date": "2010-06-30",
       "superseded_rule": "2008-03-31 to 2010-03-31: fire if the trailing 8-quarter correlation is above zero. Dropped because eight observations cannot tell the sign of a correlation.",
       "latest_range": [
-        -0.358,
-        0.016
+        -0.365,
+        0.008
       ],
       "revised_at": "2010-03-31"
     },
@@ -47,15 +47,15 @@
       "rule": "Fire a review if a quarterly return is more than 3 standard deviations from the mean of all earlier measured quarters, in either direction, once 8 earlier quarters exist. Computed by engine.triggers.is_extreme_return."
     }
   },
-  "last_reviewed": "2010-03-31",
-  "next_scheduled_review": "2010-06-30",
+  "last_reviewed": "2010-06-30",
+  "next_scheduled_review": "2010-09-30",
   "open_issues": [
     {
       "id": "index-linked-gilt-data",
       "opened": "2008-03-31",
-      "issue": "INXG.L has daily prices on Yahoo from 2008-01-02, so an index-linked gilt sleeve is investable at this date. The committee debated it on 2008-09-30 and did not adopt it.",
-      "next_step": "Take it at the 2010-06-30 review, now that the short-dated decision is settled.",
-      "status": "reopened 2010-03-31 by its own condition (b)"
+      "issue": "An equal split of the gilt sleeve between nominal and index-linked gilts was debated on 2008-09-30, 2008-12-31 and 2010-06-30, and declined each time.",
+      "next_step": "Reopen only if the mandate gains a horizon or a real spending need.",
+      "status": "closed 2010-06-30: declined"
     },
     {
       "id": "short-duration-gilt-data",

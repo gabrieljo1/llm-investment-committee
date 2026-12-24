@@ -1283,5 +1283,69 @@
     "checkpoint": "2010-Q1",
     "used_in_decision": true,
     "summary": "The covariance of government bonds with stocks is unstable and changes sign: high in the early 1980s, negative in the 2000s and most of all in the downturns of 2000-02 and 2007-09. Used in the decision on short-dated gilts. Read from the abstract and search summaries, not the full paper."
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Maintains the Size of the Asset Purchase Programme at £200 billion (April 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-04-08",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/april/mpc-april-2010",
+    "summary": "No change to Bank Rate or to the stock of purchases.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-06-30",
+    "checkpoint": "2010-Q2"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Maintains the Size of the Asset Purchase Programme at £200 Billion (May 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-05-10",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/may/mpc-may-2010",
+    "summary": "No change to Bank Rate or to the stock of purchases.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-06-30",
+    "checkpoint": "2010-Q2"
+  },
+  {
+    "title": "Letter from the Governor to the Chancellor (May 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-05-18",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/may/letter-from-the-governor-to-the-chancellor",
+    "summary": "CPI inflation in the 12 months to April was 3.7%, which required an open letter.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-06-30",
+    "checkpoint": "2010-Q2"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Maintains the Size of the Asset Purchase Programme at £200 Billion (June 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-06-10",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/june/mpc-june-2010",
+    "summary": "No change to Bank Rate or to the stock of purchases.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-06-30",
+    "checkpoint": "2010-Q2"
   }
 ]
