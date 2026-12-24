@@ -1149,5 +1149,55 @@
     "source_type": "web_macro",
     "date_reviewed": "2009-09-30",
     "checkpoint": "2009-Q3"
+  },
+  {
+    "title": "The Stock-Bond Correlation and Macroeconomic Conditions: One and a Half Centuries of Evidence",
+    "authors": [
+      "Jian Yang",
+      "Yinggang Zhoub",
+      "Zijun Wangc"
+    ],
+    "publication_date": "2009-01-01",
+    "date_precision": "year",
+    "venue": "",
+    "summary": "US and UK evidence from 1855 to 2001: the stock-bond correlation changes with economic conditions, and higher correlations tend to follow higher short-term interest rates and, less strongly, higher inflation. Useful background for the March 2010 correlation test. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Risk Management",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2009-12-31",
+    "checkpoint": "2009-Q4",
+    "used_in_decision": true,
+    "semantic_scholar_id": "aab4a418ef1e92f3e74ad3eb634beb4ca2a63e01"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Increases Size of Asset Purchase Programme by £25 Billion to £200 Billion",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-11-05",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/november/mpc-november-2009",
+    "summary": "UK output has fallen by almost 6% since the start of 2008, and GDP fell again in the third quarter. Surveys suggest a pickup may come soon.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-12-31",
+    "checkpoint": "2009-Q4"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and continues with £200 Billion Asset Purchase Programme",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-12-10",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/december/mpc-december-2009",
+    "summary": "£188 billion of purchases made. The programme is expected to take two more months.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-12-31",
+    "checkpoint": "2009-Q4"
   }
 ]
