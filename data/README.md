@@ -6,6 +6,7 @@ Drop benchmark return series here as CSVs. One file per benchmark, e.g.:
 
 - `global_equity.csv` — the MSCI World **price** index in GBP. It leaves out dividends, so equity returns are understated by about 2 percentage points a year.
 - `uk_gilts_all_stocks.csv` — note: this is **all-stocks** gilts (`IGLT.L`), not short-duration. The short-duration equivalent (`IGLS.L`) doesn't launch until April 2009, after the simulation's Jan 2008 start, so it isn't available as a Day 1 option. The committee can still choose to weight toward shorter duration once `IGLS.L` data exists from 2009 onward, or reason about duration risk qualitatively before then.
+- `uk_gilts_short_dated.csv` — `IGLS.L`, from its first full quarter (2009-09-30). A candidate only; the live portfolio does not hold it.
 - (add more as the committee adopts new strategies, e.g. `factor_value.csv`, `factor_momentum.csv`)
 
 ## Expected format

@@ -12,21 +12,31 @@ quarter by quarter from January 2008, using only research and data dated before 
 
 ## Results so far
 
-The simulation has reached **30 September 2008**: four meetings and two measured quarters.
+The simulation has reached **31 March 2010**: ten meetings and eight measured quarters.
 
 | | Value of £1m | Return | Worst fall |
 | --- | ---: | ---: | ---: |
-| Committee, after costs | £944,759 | −5.52% | −5.52% |
-| 60/40 benchmark, no costs | £944,806 | −5.52% | −5.52% |
-| 100% global equity, no costs | £915,893 | −8.41% | −8.41% |
+| Committee, after costs | £1,071,866 | +7.2% | −12.0% |
+| 60/40 benchmark, no costs | £1,072,232 | +7.2% | −12.0% |
+| 100% global equity, no costs | £1,091,423 | +9.1% | −22.5% |
 
-The committee has held a 60/40 split of global equity and UK gilts since its first meeting, so it
-matches the benchmark apart from £47 of trading costs. With no return history to estimate from, it
-chose a fixed split over an optimiser, and nothing since has met its own bar for a change. Two
-quarters say nothing about performance either way.
+**The committee has not beaten anything.** It has held a 60/40 split of global equity and UK gilts
+since its first meeting, so it matches the benchmark apart from about £330 of trading costs. Eight
+quarters would say very little about performance in any case.
+
+The reasoning is the interesting part. In two years the committee:
+
+- turned down index-linked gilts, because its mandate states no liability for them to hedge;
+- reviewed a 13.4% quarterly *gain* as a volatility alarm, because its rule did not say "losses only";
+- found that its own equity data left out dividends, and wrote that down rather than restating it;
+- fixed a test nine months ahead for switching to short-dated gilts, got a barely positive answer
+  (a correlation of +0.009), and voted 3 to 1 to follow the rule anyway.
+
+That last vote would be its first change of strategy. It is waiting for human sign-off, and the
+simulation is paused until then.
 
 Reproduce the table and chart with `python scripts/build_report.py`. The full reasoning, including
-dissent, is in [`logs/2008.md`](logs/2008.md).
+dissent, is in [`logs/`](logs/).
 
 ## The problem
 
@@ -99,12 +109,12 @@ To run the next meeting:
 - The first quarter of 2008 was not measured, so the record starts on 31 March 2008.
 - Trading costs (0.10% per trade) apply from 30 September 2008. Earlier meetings were not restated.
 - Tax is ignored, and equity is not hedged against currency moves.
-- The gilt fund holds long-dated bonds, because no short-dated fund existed yet.
+- The gilt fund holds long-dated bonds, because no short-dated fund existed until April 2009.
 - One model plays all four members, so their disagreements are not independent opinions.
 
 ## Roadmap
 
-- Run the meetings to the end of 2010.
+- Decide the short-dated gilt vote, then run the meetings to the end of 2010.
 - Decide whether to move to an equity series that includes dividends.
 
 ## Licence

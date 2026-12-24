@@ -31,6 +31,7 @@ END = None  # defaults to today
 
 GLOBAL_EQUITY_TICKER = "^990100-USD-STRD"   # MSCI World PRICE index, USD: leaves out dividends
 UK_GILTS_TICKER = "IGLT.L"                   # iShares Core UK Gilts (all-stocks) — confirmed data from 2008-01-02
+SHORT_GILTS_TICKER = "IGLS.L"                 # iShares UK Gilts 0-5yr — first traded 2009-04-17
 FX_TICKER = "GBPUSD=X"                       # for converting the USD equity series to GBP
 
 
@@ -41,6 +42,8 @@ def fetch_quarterly_returns(ticker: str, start: str = START, end: str = END) -> 
         close = close.iloc[:, 0]
     close = close.dropna()
     quarterly = close.resample("QE").last()
+    # The current quarter is unfinished, so its return would be a partial one.
+    quarterly = quarterly[quarterly.index < pd.Timestamp.today().normalize()]
     returns = quarterly.pct_change().dropna()
     returns.name = "total_return"
     return returns
@@ -71,6 +74,9 @@ if __name__ == "__main__":
     print("Fetching UK gilts (all-stocks — see CLAUDE.md on short-duration data availability)...")
     gilts = fetch_quarterly_returns(UK_GILTS_TICKER)
     save(gilts, "uk_gilts_all_stocks.csv")
+
+    print("Fetching UK gilts (short-dated)...")
+    save(fetch_quarterly_returns(SHORT_GILTS_TICKER), "uk_gilts_short_dated.csv")
 
     print("\nDone. Check the date ranges above match what you expect (2008-01 onward).")
     print("If a series is shorter than expected, the committee simply won't have that")

@@ -1199,5 +1199,53 @@
     "source_type": "web_macro",
     "date_reviewed": "2009-12-31",
     "checkpoint": "2009-Q4"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Maintains the Size of the Asset Purchase Programme at £200 Billion",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-02-04",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/february/mpc-february-2010",
+    "summary": "The Bank stops adding to its asset purchases. The UK economy recorded sluggish growth in the final quarter of 2009.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-03-31",
+    "checkpoint": "2010-Q1"
+  },
+  {
+    "title": "Letter from the Governor to the Chancellor (February 2010)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-02-16",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/february/letter-from-the-governor-to-the-chancellor-2",
+    "summary": "CPI inflation in the 12 months to January was 3.5%, which required an open letter.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-03-31",
+    "checkpoint": "2010-Q1"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Maintains the Size of the Asset Purchase Programme at £200 billion",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2010-03-04",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2010/march/mpc-march-2010",
+    "summary": "No change to Bank Rate or to the stock of purchases.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2010-03-31",
+    "checkpoint": "2010-Q1"
   }
 ]

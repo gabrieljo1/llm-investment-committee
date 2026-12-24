@@ -1,26 +1,26 @@
 {
   "from": "2008-03-31",
-  "to": "2008-12-31",
-  "measured_quarters": 3,
-  "fees_gbp": 106.62,
+  "to": "2010-03-31",
+  "measured_quarters": 8,
+  "fees_gbp": 328.92,
   "portfolios": {
     "Committee, after costs": {
-      "current_value_gbp": 943304.14,
-      "total_return_pct": -5.67,
-      "max_drawdown_pct": -5.67,
-      "annualized_volatility_pct": 3.9
+      "current_value_gbp": 1071865.89,
+      "total_return_pct": 7.19,
+      "max_drawdown_pct": -11.98,
+      "annualized_volatility_pct": 12.51
     },
     "60/40 benchmark": {
-      "current_value_gbp": 943410.69,
-      "total_return_pct": -5.66,
-      "max_drawdown_pct": -5.66,
-      "annualized_volatility_pct": 3.9
+      "current_value_gbp": 1072231.88,
+      "total_return_pct": 7.22,
+      "max_drawdown_pct": -11.97,
+      "annualized_volatility_pct": 12.52
     },
     "100% global equity": {
-      "current_value_gbp": 866708.44,
-      "total_return_pct": -13.33,
-      "max_drawdown_pct": -13.33,
-      "annualized_volatility_pct": 3.07
+      "current_value_gbp": 1091422.58,
+      "total_return_pct": 9.14,
+      "max_drawdown_pct": -22.52,
+      "annualized_volatility_pct": 19.87
     }
   }
 }
