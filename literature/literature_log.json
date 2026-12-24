@@ -886,5 +886,119 @@
     "source_type": "web_macro",
     "date_reviewed": "2008-09-30",
     "checkpoint": "2008-Q3"
+  },
+  {
+    "title": "Inflation, Real Interest Rates, and the Bond Market: A Study of UK Nominal and Index-Linked Government Bond Prices",
+    "authors": [
+      "D. Barr",
+      "J. Campbell"
+    ],
+    "publication_date": "1997-08-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Uses UK index-linked and nominal gilts to separate real rates from expected inflation, and finds that long nominal yields move mostly with expected inflation. This is the UK evidence behind the index-linked proposal. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Macro Research",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-12-31",
+    "checkpoint": "2008-Q4",
+    "used_in_decision": true,
+    "semantic_scholar_id": "b902e09f595c8a7370b573a7a4f93ac7c5901ae5"
+  },
+  {
+    "title": "Asset Fire Sales (and Purchases) in Equity Markets",
+    "authors": [
+      "Joshua D. Cóval",
+      "Erik Stafford"
+    ],
+    "publication_date": "2007-11-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Funds facing large withdrawals sell what they already hold and push prices below fundamental value for a time. A reason not to become a forced or panicked seller. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Behavioral Finance",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-12-31",
+    "checkpoint": "2008-Q4",
+    "used_in_decision": true,
+    "semantic_scholar_id": "290538c1ab26c2c7fb912c4cba5a7af62eb2197c"
+  },
+  {
+    "title": "Bank of England Reduces Bank Rate by 0.5 Percentage Points to 4.5%",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-10-08",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/october/mpc-october-2008",
+    "summary": "Coordinated cut with five other central banks at a special meeting. The Committee says rate cuts alone cannot be expected to resolve the problems in financial markets.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-12-31",
+    "checkpoint": "2008-Q4"
+  },
+  {
+    "title": "Recapitalisation of the UK banking system",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-10-08",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/october/recapitalisation-of-the-uk-banking-system",
+    "summary": "The Governor comments on a government programme to recapitalise UK banks, calling at least £50 billion necessary.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-12-31",
+    "checkpoint": "2008-Q4"
+  },
+  {
+    "title": "Bank of England Reduces Bank Rate by 1.5 Percentage Points to 3%",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-11-06",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/november/mpc-november-2008",
+    "summary": "CPI inflation 5.2% in September, but the risks to inflation have moved decisively to the downside. Oil has fallen by more than half since mid-summer.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-12-31",
+    "checkpoint": "2008-Q4"
+  },
+  {
+    "title": "Bank of England Reduces Bank Rate by 1.0 Percentage Points to 2.0%",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-12-04",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/december/mpc-december-2008",
+    "summary": "CPI inflation 4.5% in October. The Committee sees a substantial risk of undershooting the 2% target in the medium term. Credit conditions remain extremely difficult.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-12-31",
+    "checkpoint": "2008-Q4"
+  },
+  {
+    "title": "Letter from the Governor to the Chancellor (December 2008)",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-12-16",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/december/letter-from-the-governor-to-the-governor-announcement",
+    "summary": "CPI inflation in the 12 months to November was 4.1%, still far enough above target to require an open letter.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-12-31",
+    "checkpoint": "2008-Q4"
   }
 ]
