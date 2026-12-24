@@ -1067,5 +1067,37 @@
     "source_type": "web_macro",
     "date_reviewed": "2009-03-31",
     "checkpoint": "2009-Q1"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Increases Size of Asset Purchase Programme by £50 Billion to £125 Billion",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-05-07",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/may/mpc-may-2009",
+    "summary": "CPI inflation 2.9% in March and expected to fall below target later in the year. Surveys show promising signs that the pace of decline has begun to moderate.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-06-30",
+    "checkpoint": "2009-Q2"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and continues with £125 Billion Asset Purchase Programme",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-06-04",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/june/mpc-june-2009",
+    "summary": "Almost £80 billion of purchases made so far. The programme is expected to take two more months.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-06-30",
+    "checkpoint": "2009-Q2"
   }
 ]
