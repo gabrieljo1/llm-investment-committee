@@ -722,5 +722,169 @@
     "source_type": "web_macro",
     "date_reviewed": "2008-06-30",
     "checkpoint": "2008-Q2"
+  },
+  {
+    "title": "Portfolio Rebalancing in Theory and Practice",
+    "authors": [
+      "Yesim Tokat",
+      "Nelson W Wicas"
+    ],
+    "publication_date": "2007-05-31",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Rebalancing exists to control risk relative to the chosen mix, not to raise return; the right frequency depends on costs and drift rather than on a market view. Supports applying the standing rule without a market opinion. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Portfolio Theory",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3",
+    "used_in_decision": true,
+    "semantic_scholar_id": "18a2b21f63abaa041ebb698494f2ca4fa883594c"
+  },
+  {
+    "title": "How Regimes Affect Asset Allocation",
+    "authors": [
+      "Andrew Ang",
+      "G. Bekaert"
+    ],
+    "publication_date": "2006-02-16",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Equity returns alternate between a normal regime and a volatile one with lower means and higher correlations across markets. Using that needs an estimated regime model, which two observations cannot support. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Risk Management",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3",
+    "used_in_decision": true,
+    "semantic_scholar_id": "9ba81268b02917e2306c172637f7ae1ebc4e147a"
+  },
+  {
+    "title": "Flight-to-Quality or Flight-to-Liquidity? Evidence from the Euro-Area Bond Market",
+    "authors": [
+      "A. Beber",
+      "Michael W. Brandt",
+      "Kenneth A. Kavajecz"
+    ],
+    "publication_date": "2006-07-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Euro-area sovereign spreads mostly reflect credit quality, but under market stress investors chase liquidity instead. Relevant to why government bonds may rise when equities fall. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Macro Research",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3",
+    "used_in_decision": true,
+    "semantic_scholar_id": "f91d34d062b14505a625c23ec0821f86c63045d1"
+  },
+  {
+    "title": "Minutes of the Monetary Policy Committee Meeting held on 3 and 4 September 2008",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-09-17",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/minutes/2008/monetary-policy-committee-september-2008",
+    "summary": "Bank Rate held at 5.0% on 4 September by eight votes to one; David Blanchflower preferred a 50bp cut.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3"
+  },
+  {
+    "title": "Letter from the Governor to the Chancellor",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-09-16",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/september/letter-from-the-governor-to-the-chancellor",
+    "summary": "Open letter required because CPI inflation in the 12 months to August was 4.7%, up from 3.3% in May.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3"
+  },
+  {
+    "title": "Special Liquidity Scheme",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-09-17",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/september/special-liquidity-scheme",
+    "summary": "Drawdown period for the scheme extended to 30 January 2009.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3"
+  },
+  {
+    "title": "Coordinated central bank action to address pressures in global money markets",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2008-09-29",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2008/september/coordinated-central-bank-action-to-address-pressures-in-global-money-markets-sep29",
+    "summary": "Central banks state they are prepared to take further steps on funding pressures.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3"
+  },
+  {
+    "title": "Lehman Bros files for bankruptcy",
+    "authors": [
+      "BBC News"
+    ],
+    "publication_date": "2008-09-16",
+    "venue": "BBC News",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "http://news.bbc.co.uk/1/hi/business/7615931.stm",
+    "summary": "The fourth-largest US investment bank files for bankruptcy protection; S&P 500 down 4.71% on Monday 15 September; Merrill Lynch agrees to a takeover.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3"
+  },
+  {
+    "title": "Lloyds TSB seals £12bn HBOS deal",
+    "authors": [
+      "BBC News"
+    ],
+    "publication_date": "2008-09-18",
+    "venue": "BBC News",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "http://news.bbc.co.uk/1/hi/business/7622180.stm",
+    "summary": "The UK's largest mortgage lender agrees to be taken over after a run on its shares.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3"
+  },
+  {
+    "title": "B&B nationalisation is confirmed",
+    "authors": [
+      "BBC News"
+    ],
+    "publication_date": "2008-09-29",
+    "venue": "BBC News",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "http://news.bbc.co.uk/1/hi/business/7641193.stm",
+    "summary": "Bradford & Bingley's loan book taken into public ownership; depositors protected.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2008-09-30",
+    "checkpoint": "2008-Q3"
   }
 ]
