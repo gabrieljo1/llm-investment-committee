@@ -1247,5 +1247,41 @@
     "source_type": "web_macro",
     "date_reviewed": "2010-03-31",
     "checkpoint": "2010-Q1"
+  },
+  {
+    "title": "Stock Market Uncertainty and the Stock-Bond Return Relation",
+    "authors": [
+      "Robert A. Connolly",
+      "Chris Stivers",
+      "Licheng Sun"
+    ],
+    "publication_date": "2005-09-06",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "Daily US data, 1986 to 2000. The stock-bond correlation is usually positive but has sustained negative spells, and high stock market uncertainty is followed by a lower correlation. Used in the decision on short-dated gilts: a correlation near zero is a passing state, not a settled property.",
+    "persona": "Portfolio Theory",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2010-03-31",
+    "checkpoint": "2010-Q1",
+    "used_in_decision": true,
+    "semantic_scholar_id": "d9adf1cb2c7001821c75658bfdf35eb9be1ac625"
+  },
+  {
+    "title": "Inflation Bets or Deflation Hedges? The Changing Risks of Nominal Bonds",
+    "authors": [
+      "John Y. Campbell",
+      "Adi Sunderam",
+      "Luis M. Viceira"
+    ],
+    "publication_date": "2009-02-01",
+    "date_precision": "month",
+    "venue": "NBER Working Paper 14701",
+    "url": "https://www.nber.org/papers/w14701",
+    "source_type": "working_paper",
+    "persona": "Macro Research",
+    "date_reviewed": "2010-03-31",
+    "checkpoint": "2010-Q1",
+    "used_in_decision": true,
+    "summary": "The covariance of government bonds with stocks is unstable and changes sign: high in the early 1980s, negative in the 2000s and most of all in the downturns of 2000-02 and 2007-09. Used in the decision on short-dated gilts. Read from the abstract and search summaries, not the full paper."
   }
 ]

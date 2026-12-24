@@ -7,3 +7,4 @@ chromadb
 semanticscholar
 python-dotenv
 quantstats
+tokenizers<1  # chromadb 1.5.9 breaks on 1.0
