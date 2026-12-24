@@ -1099,5 +1099,55 @@
     "source_type": "web_macro",
     "date_reviewed": "2009-06-30",
     "checkpoint": "2009-Q2"
+  },
+  {
+    "title": "Optimal Versus Naive Diversification: How Inefficient is the 1/N Portfolio Strategy?",
+    "authors": [
+      "V. Demiguel",
+      "Lorenzo Garlappi",
+      "Raman Uppal"
+    ],
+    "publication_date": "2009-05-01",
+    "date_precision": "day",
+    "venue": "",
+    "summary": "The published version of the 2005 working paper cited at the founding meeting. Across several datasets, no sample-based optimiser consistently beat equal weighting out of sample, and the history needed to do so runs to hundreds of months. Six quarters is nowhere near it. (No abstract was returned; this summary is the committee's background knowledge of the paper.)",
+    "persona": "Portfolio Theory",
+    "source_type": "semantic_scholar",
+    "date_reviewed": "2009-09-30",
+    "checkpoint": "2009-Q3",
+    "used_in_decision": true,
+    "semantic_scholar_id": "5056fa2683e15c4c84d13c3dbfb949dc133850a3"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and Increases Size of Asset Purchase Programme by £50 Billion to £175 Billion",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-08-06",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/august/mpc-august-2009",
+    "summary": "The UK recession appears deeper than previously thought, but the pace of contraction has moderated and surveys suggest the trough in output is close.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-09-30",
+    "checkpoint": "2009-Q3"
+  },
+  {
+    "title": "Bank of England Maintains Bank Rate at 0.5% and continues with £175 Billion Asset Purchase Programme",
+    "authors": [
+      "Bank of England"
+    ],
+    "publication_date": "2009-09-10",
+    "venue": "Bank of England",
+    "persona": "Macro Research",
+    "used_in_decision": true,
+    "url": "https://www.bankofengland.co.uk/news/2009/september/mpc-september-2009",
+    "summary": "Almost £146 billion of purchases made. The programme is expected to take two more months.",
+    "date_precision": "day",
+    "source_type": "web_macro",
+    "date_reviewed": "2009-09-30",
+    "checkpoint": "2009-Q3"
   }
 ]
